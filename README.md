@@ -57,7 +57,7 @@ app/src/main/java/com/nutritrack/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/NutriTrack.git
+   git clone https://github.com/RichBustamante/NutriTrack.git
    ```
 
 2. Open in Android Studio
